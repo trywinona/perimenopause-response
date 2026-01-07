@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Reveal the word</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue",
+        Arial, sans-serif;
+      background-color: #ECE8F5;
+    }
+
+    .page-wrapper {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 24px;
+      background-color: #ECE8F5;
+    }
+
+    .card {
+      background-color: #ECE8F5; /* light purple background */
+      padding: 32px 24px 48px;
+      border-radius: 0; /* the image already has rounded corners */
+      max-width: 900px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .card img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+
+/** UPDATED **/
+.button-row {
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+  flex-wrap: wrap;
+  margin-top: 30px; /* moved spacing from buttons to the row */
+}
+
+.cta-button {
+  /* margin-top: 30px;  <-- remove this line */
+  background-color: #AF8EFF;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 18px 64px;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  display: inline-block;
+}
+/** UPDATED - end **/
+
+    .cta-button:hover {
+      background-color: #9072D8;
+    }
+
+    .cta-button:active {
+      transform: translateY(1px);
+    }
+
+    /* Outline version for TRY WINONA */
+  .cta-button-outline {
+    background-color: transparent;
+    color: #1A1A1A;              /* purple text */
+    border: 2px solid #1A1A1A;   /* purple border */
+  }
+
+  /* Optional: hover state for outline button */
+  .cta-button-outline:hover {
+    background-color: rgba(175, 142, 255, 0.1); /* very light purple fill on hover */
+    color: #1A1A1A;
+  }
+
+/** UPDATED **/
+  @media (max-width: 600px) {
+    .card {
+    padding: 5px 5px 5px;
+  }
+
+    .button-row {
+    gap: 15px;              /* tighter space between buttons */
+    flex-direction: column;
+    align-items: center;
+    margin-top: 16px;      /* a bit less distance from the image on mobile */
+  }
+
+    .cta-button {
+      width: 100%;
+      max-width: 320px;
+      /* no margin-top here */
+    }
+    }
+/** UPDATED - end **/
+  </style>
+</head>
+<body>
+  <div class="page-wrapper">
+    <div class="card">
+      <!-- RESULT IMAGE -->
+      <picture>
+          <!-- MOBILE version -->
+    <source srcset="https://d15k2d11r6t6rl.cloudfront.net/public/users/Integrators/669d5713-9b6a-46bb-bd7e-c542cff6dd6a/d68a0bd376bc46a0950c31c47abf8022/perimenopause-mobile.png" media="(max-width: 600px)"
+    />
+
+  <!-- DESKTOP version -->
+  <img
+    src="https://d15k2d11r6t6rl.cloudfront.net/public/users/Integrators/669d5713-9b6a-46bb-bd7e-c542cff6dd6a/d68a0bd376bc46a0950c31c47abf8022/perimenopause.png" alt="Result"
+    style="width: 75%; height: auto; display: block; margin: 0 auto;"
+  />
+</picture>
+
+  <!-- CLICKABLE BUTTONS -->
+  <div class="button-row">
+    <a href="https://bywinona.com/journal/perimenopause" class="cta-button cta-button-outline">Learn More</a>
+
+    <a href="https://app.bywinona.com/eligibility" class="cta-button">Try Winona</a>
+</div>
+
+    </div>
+  </div>
+</body>
+</html>
